@@ -44,10 +44,10 @@ To use our 2014 robot Skyhammer, as mentioned before you have to use the 2014 dr
 
 ## Button Mappings
 
-# 2014
+### 2014
 https://docs.google.com/presentation/d/1KfGh9wjSEn7nLuzdwu5VtE5MwTK1NBmfwfGBj39j3C8/edit#slide=id.g334c4deefd_1_10
 
-# T-shirt cannon
+### T-shirt cannon
 
 Only one controller
 
